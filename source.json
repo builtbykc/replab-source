@@ -1,0 +1,41 @@
+{
+  "name": "RepLab Source",
+  "subtitle": "4-Day Gym Tracker for iOS (SideStore)",
+  "description": "Personal SideStore / AltStore source for RepLab — a 4-day upper/lower workout logger, rest & incline walk timer, nutrition tracker, and morning weigh-in chart.",
+  "iconURL": "https://raw.githubusercontent.com/builtbykc/replab-source/main/icons/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/builtbykc/replab-source/main/icons/icon-maskable-512.png",
+  "website": "https://replab.cloud.run",
+  "tintColor": "#10B981",
+  "nsfw": false,
+  "featuredApps": [
+    "run.cloud.replab.app"
+  ],
+  "apps": [
+    {
+      "name": "RepLab",
+      "bundleIdentifier": "run.cloud.replab.app",
+      "developerName": "RepLab",
+      "subtitle": "4-day gym, cardio & cut tracker",
+      "localizedDescription": "RepLab is an offline-ready 4-day upper/lower gym tracker featuring double-progression cues, lock-screen rest & incline walk timer notifications, haptic feedback, daily calorie/protein tracking, and a 7-day rolling weight average chart.",
+      "iconURL": "https://raw.githubusercontent.com/builtbykc/replab-source/main/icons/icon-512.png",
+      "tintColor": "#10B981",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-22",
+          "localizedDescription": "Backups now export from the iPhone app. Imports are checked before they replace your data. Evening workouts are saved under the correct day.",
+          "downloadURL": "https://github.com/builtbykc/replab-source/releases/download/v1.0.2/RepLab.ipa",
+          "size": 600021,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
